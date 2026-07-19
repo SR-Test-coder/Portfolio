@@ -2,13 +2,13 @@ export const profile = {
   name: 'Satyam Raj',
   initials: 'SR',
   role: 'Software Developer',
-  company: 'Open Limits',
-  location: 'Noida, India',
+  company: 'LG Soft',
+  location: 'Bengaluru, India',
   phone: '+91 8529228967',
   phoneHref: 'tel:+918529228967',
   email: 'satyamraj1905@gmail.com',
   emailHref: 'mailto:satyamraj1905@gmail.com',
-  portfolio: 'https://satyam-raj-portfolio.vercel.app/',
+  portfolio: 'https://portfolio-cz0buzw6g-tcxic-sr.vercel.app/',
   resume: '/Satyam_Raj.pdf',
   links: {
     linkedin: 'https://www.linkedin.com/in/satyam-raj-b59061250/',
@@ -19,7 +19,7 @@ export const profile = {
     codechef: 'https://www.codechef.com/users/ayush_gupta4'
   },
   summary:
-    'Software Developer at Open Limits, focused on production web applications, Core Web Vitals, smoother interactions, and performance-first frontends. Experience includes IIT Kharagpur biomedical antenna validation, LNMIIT research work, and teaching assistance for Digital Communication Lab.'
+    'Software Developer at LG Soft, focused on production web applications, Core Web Vitals, smoother interactions, and performance-first frontends. Experience includes IIT Kharagpur biomedical antenna validation, LNMIIT research work, and teaching assistance for Digital Communication Lab.'
 };
 
 export const socials = [
@@ -93,9 +93,9 @@ export const experiences = [
   {
     id: 'open-limits',
     title: 'Software Developer',
-    organization: 'Open Limits',
-    location: 'Noida, India',
-    period: 'Sept 2025 - Present',
+    organization: 'LG Soft',
+    location: 'Bengaluru, India',
+    period: 'Oct 2025 - Present',
     tag: 'Production Web Applications',
     report:
       'https://drive.google.com/file/d/1bF5f7_HAD4QYuHr1cAwBFIfiFa_3bRNM/view?usp=sharing',
